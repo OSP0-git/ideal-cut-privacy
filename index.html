@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Черновик политики конфиденциальности игры «Идеальный разрез» для Android, Windows и браузера.">
+  <meta name="description" content="Политика конфиденциальности Android-версии игры «Идеальный разрез» в RuStore.">
+  <link rel="canonical" href="https://osp0-git.github.io/ideal-cut-privacy/">
   <title>Политика конфиденциальности — Идеальный разрез</title>
   <style>
     :root {
@@ -37,7 +37,8 @@
     p { margin: 0 0 .85rem; }
     p:last-child { margin-bottom: 0; }
     .intro, .date { color: var(--muted); }
-    code { overflow-wrap: anywhere; }
+    code, address a { overflow-wrap: anywhere; }
+    address { font-style: normal; }
     .date { font-size: .9375rem; }
     .layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem 3.5rem; padding-block: 2.2rem 4rem; }
     nav { align-self: start; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: 1rem; font-size: .95rem; }
@@ -48,7 +49,6 @@
     a:hover { text-decoration-thickness: .14em; }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
     article { max-width: 46rem; min-width: 0; }
-    aside { padding: .85rem 1.1rem; border-left: .25rem solid var(--accent); background: var(--lilac); border-radius: .2rem .75rem .75rem .2rem; }
     section { margin-top: 2rem; padding-bottom: 1.55rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
     section:last-child { border-bottom: 0; padding-bottom: 0; }
     ul { padding-inline-start: 1.23rem; margin: .4rem 0 .95rem; }
@@ -66,8 +66,8 @@
     <div class="wrap">
       <div class="brand"><span class="mark" aria-hidden="true"></span>Идеальный разрез</div>
       <h1>Политика конфиденциальности</h1>
-      <p class="intro">Как игра хранит прогресс и какие данные могут обрабатывать рекламные сервисы.</p>
-      <p class="date">Редакция черновика от <time datetime="2026-12-06">6 декабря 2026 года</time></p>
+      <p class="intro">Android · RuStore</p>
+      <p class="date">Вступает в силу <time datetime="2026-12-06">6 декабря 2026 года</time></p>
     </div>
   </header>
   <main class="wrap layout">
@@ -82,46 +82,40 @@
       </ul>
     </nav>
     <article>
-      <aside><p><strong>Черновик, не действует.</strong> Сведения основаны на доступных сборках проекта. Издатель, контакт и дата вступления в силу требуют подтверждения.</p></aside>
       <section id="scope" aria-labelledby="scope-heading">
         <h2 id="scope-heading">Приложение и издатель</h2>
-        <p>Эта редакция описывает игру «Идеальный разрез» для Android, Windows и браузера, включая сборки для RuStore и Яндекс Игр.</p>
-        <p>Для Android проверены два APK версии 1.0.0 (пакет <code>com.osp0games.idealcut</code>). Для Windows и браузера описание основано на сборках проекта и коде игры. Конфигурация версий, размещённых в каталогах, пока не подтверждена.</p>
-        <p>Имя или наименование издателя, сведения об ответственном за обработку данных лице и его публичный контакт уточняются.</p>
+        <p>Политика применяется к Android-версии игры «Идеальный разрез» (пакет <code>com.osp0games.idealcut</code>), распространяемой через RuStore. Игру размещает Харлампьев Тимур Андреевич, физическое лицо.</p>
+        <p>Рекламную монетизацию через Рекламную сеть Яндекса ведёт ИП Харлампьева Светлана Владимировна. Она принимает обращения по вопросам обработки данных.</p>
       </section>
       <section id="local" aria-labelledby="local-heading">
         <h2 id="local-heading">Игровые данные</h2>
-        <p>Игра сохраняет результаты разрезов, прохождение и пропуски уровней, число неудачных попыток, ключи, открытые подсказки и настройки звука и вибрации. Сохранение позволяет продолжить игру после перезапуска. У игры нет собственного аккаунта. Игра хранит сохранение локально и не отправляет его издателю или рекламным сервисам.</p>
-        <p>Прогресс и настройки хранятся до удаления локального сохранения. Чтобы их сбросить:</p>
-        <ul>
-          <li><strong>Android.</strong> В настройках системы откройте список приложений, выберите «Идеальный разрез» и очистите данные приложения.</li>
-          <li><strong>Windows.</strong> Закройте игру. Откройте в Проводнике папку <code>%APPDATA%\Godot\app_userdata\Идеальный разрез</code> и удалите <code>progress.json</code>, а также <code>progress.json.bak</code> и <code>progress.json.tmp</code>, если они есть.</li>
-          <li><strong>Браузер.</strong> В настройках браузера очистите данные сайта, на котором открывается игра. Это может удалить и другие локальные данные этого сайта.</li>
-        </ul>
+        <p>Для игры не требуется регистрация. Приложение хранит на устройстве результаты разрезов, прохождение и пропуски уровней, число неудачных попыток, ключи, открытые подсказки и настройки звука и вибрации. Сохранение позволяет продолжить игру после перезапуска. Игра не передаёт эти данные издателю или рекламной сети. В игре нет аналитики и облачного сохранения прогресса.</p>
+        <p>Прогресс и настройки хранятся до очистки данных приложения или его удаления. Чтобы сбросить их, откройте список приложений в настройках Android, выберите «Идеальный разрез» и очистите данные приложения.</p>
       </section>
       <section id="platforms" aria-labelledby="platforms-heading">
         <h2 id="platforms-heading">Реклама и сторонние сервисы</h2>
-        <h3>Android</h3>
-        <p>Обычный APK версии 1.0.0 не содержит рекламного SDK. APK для RuStore той же версии включает Yandex Mobile Ads SDK 8.7.1. В проверенном APK для RuStore автоматическая инициализация SDK и рекламные запросы игры отключены.</p>
-        <p>Если в другой сборке будет включена реклама, Яндекс сможет получать технические данные соединения, в том числе IP-адрес, для подбора, показа и оценки эффективности объявлений. В проверенном APK для RuStore нет разрешений на геолокацию и рекламный идентификатор Android. В коде интеграции отключена передача местоположения с устройства. Настройки APK предусматривают возрастное ограничение для рекламы и не передают SDK согласие на персонализацию. Возрастной рейтинг и конфигурация рекламы для релиза уточняются.</p>
-        <p><a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">Документация Yandex Mobile Ads SDK о данных</a> · <a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a>.</p>
-        <h3>Windows и отдельная браузерная версия</h3>
-        <p>В сборке для Windows и отдельной браузерной сборке рекламная интеграция игры не запускается.</p>
-        <h3>Яндекс Игры</h3>
-        <p>В сборке для Яндекс Игр SDK получает события готовности игры и начала и остановки игрового сеанса, а также запросы на полноэкранную рекламу и рекламу с вознаграждением. Яндекс может получать IP-адрес, сведения о браузере и устройстве и данные о взаимодействии с его сервисами для работы площадки и показа рекламы. Категории данных, цели и сроки их хранения указаны в документах Яндекса.</p>
-        <p><a href="https://yandex.ru/dev/games/doc/ru/sdk/sdk-adv">Документация рекламного SDK Яндекс Игр</a> · <a href="https://yandex.ru/legal/games_termsofuse/">Условия Яндекс Игр</a> · <a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a>.</p>
+        <h3>Рекламная сеть Яндекса</h3>
+        <p>Игра использует Yandex Mobile Ads SDK для показа полноэкранной рекламы при переходе между уровнями и рекламы с вознаграждением по выбору игрока. При рекламном запросе Яндекс получает технические сведения о подключении, включая IP-адрес. Эти сведения используются для подбора и показа объявлений и оценки их эффективности.</p>
+        <p>В сборке для RuStore приложение не запрашивает разрешения на доступ к местоположению и рекламному идентификатору Android. Передача местоположения с устройства через SDK отключена. Игра передаёт SDK настройку возрастного ограничения и не передаёт согласие на персонализацию рекламы.</p>
+        <p>Яндекс хранит полученные данные согласно своей политике конфиденциальности. В ней описаны критерии хранения и порядок обращений об исправлении или удалении данных.</p>
+        <p><a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">Сведения о данных Yandex Mobile Ads SDK</a> · <a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a>.</p>
         <h3>Хостинг этой страницы</h3>
-        <p>Страница размещена на GitHub Pages. У страницы нет форм, аналитики и рекламных скриптов. GitHub регистрирует IP-адрес посетителя в целях безопасности. Условия хранения данных и способы обращения описаны в политике GitHub.</p>
-        <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">Как работает GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика конфиденциальности GitHub</a>.</p>
+        <p>Страница размещена на GitHub Pages. На ней нет форм, аналитики и рекламных скриптов. При посещении страницы GitHub регистрирует IP-адрес в целях безопасности. Сведения о хранении таких данных и способах обращения приведены в документах GitHub.</p>
+        <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Сбор данных в GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика конфиденциальности GitHub</a>.</p>
       </section>
       <section id="retention" aria-labelledby="retention-heading">
         <h2 id="retention-heading">Обращения пользователей</h2>
-        <p>Здесь будет опубликован контакт для запросов о доступе к данным, их исправлении или удалении. Канал обращения, порядок обработки и срок хранения переписки уточняются. Локальное сохранение можно удалить самостоятельно по инструкции в разделе <a href="#local">«Игровые данные»</a>.</p>
-        <p>По данным, которые получает Яндекс или GitHub, можно обратиться напрямую к соответствующему сервису. Контакты и порядок обращения приведены в их политиках. <a href="https://yandex.ru/legal/confidential/">Обращения в Яндекс</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Обращения в GitHub</a>.</p>
+        <p>Чтобы узнать об обработке ваших персональных данных или запросить их исправление или удаление, напишите по указанному ниже адресу. Адрес отправителя, текст письма и приложенные сведения используются для рассмотрения обращения и ответа. Они хранятся до завершения работы с обращением или дольше, если закон устанавливает другой срок.</p>
+        <address>
+          ИП Харлампьева Светлана Владимировна<br>
+          <a href="mailto:pihpuh0@gmail.com">pihpuh0@gmail.com</a><br>
+          630083, Новосибирская область, г. Новосибирск, ул. Большевистская, д. 98
+        </address>
+        <p>Запросы о данных, полученных Яндексом или GitHub, можно направить этим сервисам по контактам в их политиках. Для удаления прогресса воспользуйтесь инструкцией в разделе <a href="#local">«Игровые данные»</a>.</p>
       </section>
       <section id="age" aria-labelledby="age-heading">
         <h2 id="age-heading">Редакция политики</h2>
-        <p>Дата вступления политики в силу и адрес действующей редакции будут указаны после согласования.</p>
+        <p>Политика вступает в силу <time datetime="2026-12-06">6 декабря 2026 года</time>. Действующая редакция и её дата доступны <a href="https://osp0-git.github.io/ideal-cut-privacy/">на этой странице</a>.</p>
       </section>
     </article>
   </main>
